@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.finance</groupId>
-	<artifactId>ExpenseTracker</artifactId>
+	<artifactId>Trackly</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ExpenseTracker</name>
-	<description>Application on expense tracker</description>
+	<name>Trackly</name>
+	<description>Trackly - Full-stack expense tracking application</description>
 	<url/>
 	<licenses>
 		<license/>

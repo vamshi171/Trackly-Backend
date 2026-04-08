@@ -2,7 +2,7 @@
 
 ## ✅ What's Implemented
 
-Your Expense Tracker now has a complete **role-based access control system** with two roles:
+Your Trackly now has a complete **role-based access control system** with two roles:
 - **USER** - Regular users managing expenses
 - **ADMIN** - System administrators with elevated privileges
 

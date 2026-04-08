@@ -2,7 +2,7 @@
 
 ## Architecture Overview
 
-This document describes the complete role-based access control system for the Expense Tracker application.
+This document describes the complete role-based access control system for the Trackly application.
 
 ---
 
